@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    margin: 20px;
+    width: 90%;
+    height: 30%;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    /* border: 2px solid; */
+    padding: 10px;
+    border-radius: 20px 20px;
+}
+nav .right_nav{
+    color: hsl(1, 2, 0.5);
+    width: 200px;
+}
+nav div .first{
+    color: #00f200;
+    font-size: 2rem;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+}
+
+li{
+    
+    margin: 5px;
+    padding: 5px;
+    color: white;
+}
+nav a{
+    color: blue;
+    text-decoration: none;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+nav .nav-right{
+    color: #f0f0f0;
+    padding: 15px;
+}
+
+nav .nav-right span:nth-child(1){
+    background-color: white;
+    color: black;
+    margin: 50px 5px;
+    padding: 5px 20px;
+    margin-bottom: 50px;
+    border-radius: 15px;
+    padding-bottom: 20px;
+}
+nav .nav-right span:nth-child(2){
+    background-color: blue;
+    margin: 50px 0;
+    padding: 5px 20px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+    padding-bottom: 20px;
+}
+nav .nav-right span:nth-child(1) a{
+    color: black;
+}
+nav .nav-right span:nth-child(2) a{
+    color: white;
+}
+/* section .about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+} */
+/* .about{
+    background-image: url("./ECO-forest-hub/images/Froest_img2.jpg");
+    height: 100vh;
+    color: bisque;
+    display: flex;
+    font-size: 10px;
+    margin: 20rem;
+} */
+
+body{
+    background-image: url("./ECO-forest-hub/images/Froest_img2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    /* color: azure; */
+
+}
+section .main{
+    width: 70%;
+}
+section .about{
+    /* background-image: url("./ECO-forest-hub/images/Froest_img2.jpg"); */
+
+    width: 40%;
+    height: 100%;
+    margin: 10px;
+    padding: 5em;
+}
+section .about h2{
+    font-size: 4em;
+    color: hsl(1, 2, 0.5);
+}
+section .about p{
+    font-weight: 20em;
+    font-size: 1em;
+    margin: 20px;
+    width: 20em;
+}
+h2,p{
+    color: #fff;
+}
+section .input{
+    border: 2px solid white;
+    border-radius: 50px;
+    border-style: none;
+    width: 17em;
+    height: 3em;
+    padding: 10px;
+    background-color: white;
+    color: black;
+}
+section input{
+    padding: 2px;
+    border-right: none;
+    border-top: none;
+    border-bottom: none;
+}
+section .input b{
+    color: blue;
+    
+}
+

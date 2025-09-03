@@ -1,0 +1,219 @@
+/* Global Styles */
+body {
+        /* background-image:
+    linear-gradient(rgb(0 0 255 / 0.5), rgb(255 255 0 / 0.5)),
+    url("../ECO-forest-hub/images/forest_3.jpg");
+    background-size: cover;
+    background-position: no-repeat center; */
+    height: 100vh;
+    background-repeat: no-repeat;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f9f4; /* Light green background */
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #228b22; /* Forest green */
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* Header/Navigation */
+header {
+    background-color: #006400; /* Dark green */
+    color: white;
+    padding: 10px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    background-color: #228b22;
+}
+
+section .about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+section .about .about-content{
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 600px;
+}
+section  h2{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: white;
+}
+section  p{
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: white;
+}
+.about{
+    background-image:
+  /* linear-gradient(rgb(0 0 255 / 0.5), rgb(255 255 0 / 0.5)), */
+  url("../ECO-forest-hub/images/Froest_img2.jpg");
+  background-size: cover;
+    background-position: no-repeat center;
+
+    height: 100vh;
+    /* color: bisque; */
+    display: flex;
+    /* font-size: 10px; */
+    /* margin: 20rem; */
+}
+
+/* Hero Section */
+.hero {
+    background: url('../images/forest.jpg') no-repeat center/cover; /* Replace with your image */
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+.cta-button {
+    background-color: #228b22;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: #006400;
+}
+
+/* Facts Section */
+.facts-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.fact-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.fact-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Solutions Section */
+.solutions-section {
+    background-color: #e0f7e0; /* Light green */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.solutions-section ul {
+    padding: 0;
+}
+
+.solutions-section li {
+    margin: 10px 0;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #228b22;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #006400;
+}
+
+/* Footer */
+footer {
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .hero {
+        height: 40vh;
+    }
+}
